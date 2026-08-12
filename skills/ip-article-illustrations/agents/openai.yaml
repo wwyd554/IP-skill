@@ -1,0 +1,4 @@
+interface:
+  display_name: "IP Article Illustrations"
+  short_description: "Generate article illustrations with any imported IP character"
+  default_prompt: "Use $ip-article-illustrations to import my IP pack and illustrate this article consistently."
